@@ -19,6 +19,39 @@ minutes, etc. `Ctrl+A` pour revenir dans les setting. A mémoriser les credentia
 * Wait `5` seconds and double check
 * Activer `Execute a command` mettre la commande de l'étape 4
 
+Configure the account for Windows Kiosk Mode
+---
+* Switch to admin account
+* Download and install [ADK](https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install)
+* Once installed go under Windows Kits/ Concepteur de configuration
+* Mettre en service des appareils kiosque 
+1. Configurer un appareil -> Désactiver
+2. Configurer un réseau -> Désactiver 
+3. Gestion des comptes -> Désactiver
+4. Ajouter des applications - rien à faire
+5. Ajouter des certificats - rien à faire
+6. Configurer le compte kiosque et l'application
+* Créer un compte d'utilisateur en mode kiosk -> non
+* Configurer l'application
+* username NOM DU USER KIOSK donnée avant
+* Type d'app -> Classique
+* Chemin complet d'application: Chemin du "restart on crash". Il faut que ça commence avec C: et il doit se finir avec .exe
+7. Configurer les paramètres communs de kiosque
+* Rajouter settings pour enlever screen saver + energy saver
+8. Terminer
+
+Sauver le fichier de provisioning. 
+Executer le fichier de provisioning. 
+
+Should be all good. 
+
+Notes
+---
+`Ctrl+Alt+Del` seul moyen de reprendre le contrôle en changent utilisateur etc. 
+Si il n'y a pas des fenêtres actifs, il faut aller sur gestionaire de tâches -> Fichier, executer un program et faire `explorer`.
+
+Good luck ❤️ 
+
 Links
 ===
 [Kiosk mode Windows 10](https://docs.microsoft.com/en-us/windows/configuration/kiosk-single-app)
