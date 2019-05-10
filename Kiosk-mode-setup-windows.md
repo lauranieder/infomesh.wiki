@@ -11,3 +11,5 @@ Links
 ===
 [Kiosk mode Windows 10](https://docs.microsoft.com/en-us/windows/configuration/kiosk-single-app)
 [Kiosk mode Windows 10 FR](https://docs.microsoft.com/fr-fr/windows/configuration/kiosk-single-app)
+
+https://go.microsoft.com/fwlink/?linkid=873065
