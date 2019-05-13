@@ -11,7 +11,7 @@ Configuration du compte Kiosk (switch to kiosk account)
 2. Installer [Kiosk Chrome Extension](https://chrome.google.com/webstore/detail/kiosk/afhcomalholahplbjhnmahkoekoijban)
 3. Aller sur `chrome://apps` dans la bare de navigation de Chrome et configurer l'extension (configure manually). Restart après quelques 
 minutes, etc. `Ctrl+A` pour revenir dans les setting. A mémoriser les credentials.
-4. Créer un raccourci du `Kiosk` et click droit pour avoir la commande terminal
+4. Aller sur `chrome://apps` --> Créer un raccourci du `Kiosk` et click droit pour avoir la commande terminal
 5. Installer [Restart On Crash](C:\Users\kioskinfomesh\Desktop\RestartOnCrash.exe)
 6. Configurer Restart on crash
 * Monitor the application: CHEMIN DE GOOGLE CHROME
