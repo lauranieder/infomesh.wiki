@@ -5,7 +5,7 @@ Settings -> Accounts -> Family and other accounts -> Add someone
 2. Ajouter utilisateur sans compte microsoft
 3. Créer utilisateur nommé `kiosk` (par example) sans mot de passe
 
-Configuration du compte Kiosk
+Configuration du compte Kiosk (switch to kiosk account)
 ---
 1. Installer Chrome
 2. Installer [Kiosk Chrome Extension](https://chrome.google.com/webstore/detail/kiosk/afhcomalholahplbjhnmahkoekoijban)
