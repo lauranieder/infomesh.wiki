@@ -1,6 +1,6 @@
 Créer un compte local
 ---
-Settings -> Accounts -> Family and other accounts
+Settings -> Accounts -> Family and other accounts -> Add someone
 1. Je ne dispose pas des informations de connexion de cette personne
 2. Ajouter utilisateur sans compte microsoft
 3. Créer utilisateur nommé `kiosk` (par example) sans mot de passe
