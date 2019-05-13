@@ -58,3 +58,11 @@ Links
 [Kiosk mode Windows 10 FR](https://docs.microsoft.com/fr-fr/windows/configuration/kiosk-single-app)
 
 https://go.microsoft.com/fwlink/?linkid=873065
+
+
+
+Trying to solve 
+===
+
+https://www.drivereasy.com/knowledge/fix-system-thread-exception-not-handled-bsod-error/
+https://social.technet.microsoft.com/Forums/ie/en-US/dfc465bc-7bbd-483e-b98b-2ba56fa98313/the-applicationspecific-permission-settings-do-not-grant-local-launch-permission-for-the-com-server?forum=configmgrgeneral
